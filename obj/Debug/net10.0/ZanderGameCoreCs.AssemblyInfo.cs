@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZanderGameCoreCs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+974f722d1454401cbfe6e5de9a9415274ca5738d")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZanderGameCoreCs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZanderGameCoreCs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
