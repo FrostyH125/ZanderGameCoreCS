@@ -46,7 +46,7 @@ public struct SpriteAnimationInstance
         return animation.Frames[_currentFrame];
     }
 
-    public void Update(GameTime gt)
+    public void Update(float dt)
     {
         if (IsFinished) return;
 
@@ -57,7 +57,7 @@ public struct SpriteAnimationInstance
         }
 
 
-        _currentFrameDuration += (float)gt.ElapsedGameTime.TotalSeconds;
+        _currentFrameDuration += dt;
 
         IsPlaying = true;
 

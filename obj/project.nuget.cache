@@ -1,11 +1,10 @@
 {
   "version": 2,
-  "dgSpecHash": "ZPOjFjwLW+w=",
+  "dgSpecHash": "jsUNztIG6Yo=",
   "success": true,
-  "projectFilePath": "/home/zander/Projects/C#/ZanderGameCoreCS/ZanderGameCoreCs.csproj",
+  "projectFilePath": "C:\\Users\\zande\\projects\\C#\\monogame\\ZanderGameCoreCS\\ZanderGameCoreCs.csproj",
   "expectedPackageFiles": [
-    "/home/zander/.nuget/packages/monogame.framework.native/3.8.6.1/monogame.framework.native.3.8.6.1.nupkg.sha512",
-    "/home/zander/.nuget/packages/microsoft.aspnetcore.app.ref/10.0.12/microsoft.aspnetcore.app.ref.10.0.12.nupkg.sha512"
+    "C:\\Users\\zande\\.nuget\\packages\\monogame.framework.native\\3.8.6.1\\monogame.framework.native.3.8.6.1.nupkg.sha512"
   ],
   "logs": []
 }
