@@ -6,15 +6,13 @@ namespace ZanderGameCoreCS.Monogame.Graphics;
 public readonly struct Sprite
 {
     public readonly Rectangle SourceRect;
-    readonly Texture2D? _texture;
 
-    public Sprite(int x, int y, int width, int height, Texture2D texture) {
+    public Sprite(int x, int y, int width, int height) {
         SourceRect = new(x, y, width, height);
-        _texture = texture;
     }
 
-    public void Draw(SpriteBatch spriteBatch, Vector2 position)
+    public void Draw(SpriteBatch spriteBatch, Texture2D texture, Vector2 position)
     {
-        spriteBatch.Draw(_texture, position, SourceRect, Color.White);
+        spriteBatch.Draw(texture, position, SourceRect, Color.White);
     }
 }

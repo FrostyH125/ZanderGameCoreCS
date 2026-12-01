@@ -6,16 +6,14 @@ namespace ZanderGameCoreCS.Monogame.Graphics;
 public class SpriteAnimationData
 {
     public readonly Sprite[] Frames;
-    public readonly Texture2D _texture;
     public readonly float FrameDuration;
     public readonly bool ShouldLoop;
 
-    public SpriteAnimationData(Rectangle firstFrame, int numOfFrames, float frameDuration, bool shouldLoop, Texture2D texture)
+    public SpriteAnimationData(Rectangle firstFrame, int numOfFrames, float frameDuration, bool shouldLoop)
     {
         Frames = new Sprite[numOfFrames];
         FrameDuration = frameDuration;
         ShouldLoop = shouldLoop;
-        _texture = texture;
 
         int height = firstFrame.Height;
         int width = firstFrame.Width;
@@ -24,7 +22,7 @@ public class SpriteAnimationData
 
         for (int i = 0; i < Frames.Length; i++)
         {
-            Frames[i] = new Sprite(startX + (width * i), y, width, height, _texture);
+            Frames[i] = new Sprite(startX + (width * i), y, width, height);
         }
     }
 }
@@ -80,9 +78,13 @@ public struct SpriteAnimationInstance
         }
     }
 
-    public readonly void Draw(SpriteBatch sb, Vector2 pos)
+    public readonly void Draw(SpriteBatch sb, Texture2D texture, Vector2 pos)
     {
-        CurrentSprite().Draw(sb, pos);
+        CurrentSprite().Draw(sb, texture, pos);
+    }
+
+    public readonly int CurrentFrameIndex() {
+        return _currentFrame;
     }
 
     public void Reset()

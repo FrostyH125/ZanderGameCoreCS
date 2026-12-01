@@ -1,6 +1,8 @@
 {
   "ExpandedNodes": [
-    ""
+    "",
+    "\\Monogame"
   ],
+  "SelectedNode": "\\Monogame\\SpriteAnimation.cs",
   "PreviewInSolutionExplorer": false
 }

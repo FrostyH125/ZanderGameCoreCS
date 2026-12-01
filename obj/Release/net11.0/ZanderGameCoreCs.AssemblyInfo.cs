@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ZanderGameCoreCs")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+0792ddc6d0995371a039efc585aef08b6d145ca1")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fab6ca523f09f42cd0d5f8bf1dffb2901e8f46fe")]
 [assembly: System.Reflection.AssemblyProductAttribute("ZanderGameCoreCs")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ZanderGameCoreCs")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
